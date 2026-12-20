@@ -9,7 +9,7 @@ Right now I'm a Full-Stack Developer on Google Workspace products used by enterp
 
 <p>
   <a href="https://vishal-s-portfolio-black.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/link-portfolio-dark.svg"><img alt="Portfolio" src=".github/assets/link-portfolio-light.svg" height="32"></picture></a>&nbsp;
-  <a href="https://linkedin.com/in/tambivishal3"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/link-linkedin-dark.svg"><img alt="LinkedIn" src=".github/assets/link-linkedin-light.svg" height="32"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/vishal-tambi-b180b724b/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/link-linkedin-dark.svg"><img alt="LinkedIn" src=".github/assets/link-linkedin-light.svg" height="32"></picture></a>&nbsp;
   <a href="mailto:tambivishal3@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/link-email-dark.svg"><img alt="Email" src=".github/assets/link-email-light.svg" height="32"></picture></a>&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/link-location-dark.svg"><img alt="Jaipur, India" src=".github/assets/link-location-light.svg" height="32"></picture>
 </p>
