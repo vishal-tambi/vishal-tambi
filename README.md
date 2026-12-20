@@ -1,10 +1,18 @@
-### Hi, I'm Vishal.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/header-dark.svg">
+  <img alt="Vishal Tambi. Full-stack engineer: TypeScript, React and Next.js, Node.js and Python services, computer vision and LLMs, real-time systems." src=".github/assets/header-light.svg">
+</picture>
 
 I'm a full-stack software engineer who ships products end to end: **TypeScript, React and Next.js** in the browser, **Node.js and Python** services behind them, and **computer vision and LLMs** where they earn their place. I like the hard parts: real-time systems, authentication and turning messy input into reliable data.
 
 Right now I'm a Full-Stack Developer on Google Workspace products used by enterprise IT teams: **Foresight**, **Safe Doc**, the **Fuji** admin portal, and Workspace automations. On the side I'm building **[ADEL](https://adel-private.vercel.app)**, AI exam grading for schools.
 
-[Portfolio](https://vishal-s-portfolio-black.vercel.app) · [LinkedIn](https://linkedin.com/in/tambivishal3) · [Email](mailto:tambivishal3@gmail.com) · Jaipur, India
+<p>
+  <a href="https://vishal-s-portfolio-black.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/link-portfolio-dark.svg"><img alt="Portfolio" src=".github/assets/link-portfolio-light.svg" height="32"></picture></a>&nbsp;
+  <a href="https://linkedin.com/in/tambivishal3"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/link-linkedin-dark.svg"><img alt="LinkedIn" src=".github/assets/link-linkedin-light.svg" height="32"></picture></a>&nbsp;
+  <a href="mailto:tambivishal3@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/link-email-dark.svg"><img alt="Email" src=".github/assets/link-email-light.svg" height="32"></picture></a>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/link-location-dark.svg"><img alt="Jaipur, India" src=".github/assets/link-location-light.svg" height="32"></picture>
+</p>
 
 <br>
 
@@ -40,6 +48,8 @@ Right now I'm a Full-Stack Developer on Google Workspace products used by enterp
 <br>
 
 #### Stack
+
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/stack-dark.svg"><img alt="TypeScript, JavaScript, Python, C++, React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, PostgreSQL, MongoDB, Redis, Supabase, Docker, GitHub Actions, Vercel, OpenCV" src=".github/assets/stack-light.svg"></picture>
 
 **Languages**: TypeScript, JavaScript, Python, C++, Java, SQL<br>
 **Frontend**: React, Next.js, Vue, Tailwind CSS, Framer Motion<br>
